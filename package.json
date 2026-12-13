@@ -1,0 +1,11 @@
+{
+  "name": "trailmate-kz",
+  "version": "1.0.0",
+  "description": "TrailMate KZ: hiking trails and group hikes in Kazakhstan (Assignment 1, Node.js http/fs/path)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "ISC"
+}
