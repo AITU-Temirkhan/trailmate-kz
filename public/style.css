@@ -26,3 +26,9 @@ a { color: #2f5d3a; }
 .button:hover { background: #244a2e; }
 
 footer { text-align: center; padding: 20px; color: #6b7a70; font-size: 0.9rem; }
+
+.contact-form { display: flex; flex-direction: column; gap: 8px; max-width: 500px; }
+.contact-form label { font-weight: bold; }
+.contact-form input, .contact-form textarea { padding: 10px; border: 1px solid #d5e2d8; border-radius: 6px; font: inherit; }
+.contact-form button { align-self: flex-start; border: none; cursor: pointer; font: inherit; margin-top: 8px; }
+code { background: #e6f0e8; padding: 2px 6px; border-radius: 4px; }
